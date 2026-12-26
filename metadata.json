@@ -1,0 +1,6 @@
+{
+  "name": "Durood o Tasbeeh",
+  "description": "Offline Islamic Durood library and animated wooden Tasbeeh counter with authentic Quran and verified Hadith references, Urdu translations, adjustable auto-count timer, completion notifications, and persistent history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
